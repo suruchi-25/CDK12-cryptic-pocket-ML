@@ -8,7 +8,7 @@ Suruchi Bhambri and Prakash C. Jha. *J. Chem. Inf. Model.*
 | Folder | Contents |
 |---|---|
 | `notebooks/` | `comparative_models.ipynb` (model comparison) and `xgboost_hypertune.ipynb` (feature selection, tuning, COCONUT screening) |
-| `data/` | `dock_smiles.csv` (1,755 ChEMBL CDK inhibitors: SMILES, FlexX dock score, Active/Inactive class), `rfecv_feature_list.csv` (274 selected features), `external_data.csv` (COCONUT compounds: ID and SMILES) |
+| `data/` | `dock_smiles.csv` (1,755 ChEMBL CDK inhibitors: SMILES, FlexX dock score, Active/Inactive class), `rfecv_feature_list.csv` (274 selected features)|
 | `results/` | `Predicted_Class_0_3D.sdf` (59,329 compounds predicted Active) |
 
 ## Method summary
