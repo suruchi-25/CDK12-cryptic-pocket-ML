@@ -21,4 +21,4 @@ Suruchi Bhambri and Prakash C. Jha. *J. Chem. Inf. Model.*
 - Feature selection, tuning and screening: local Jupyter, Python 3.8.10, RDKit 2024.3.2, scikit-learn 1.3.2, XGBoost 2.1.4, Optuna 4.5.0, NumPy 1.24.4, SciPy 1.10.1.
 
 ## Contact
-Prakash C. Jha, Central University of Gujarat, [email].
+Prakash C. Jha, Central University of Gujarat, [prakash.jha@cug.ac.in].
