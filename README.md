@@ -9,7 +9,7 @@ Suruchi Bhambri and Prakash C. Jha. *J. Chem. Inf. Model.*
 |---|---|
 | `notebooks/` | `comparative_models.ipynb` (model comparison) and `xgboost_hypertune.ipynb` (feature selection, tuning, COCONUT screening) |
 | `data/` | `dock_smiles.csv` (1,755 ChEMBL CDK inhibitors: SMILES, FlexX dock score, Active/Inactive class), `rfecv_feature_list.csv` (274 selected features), `external_data.csv` (COCONUT compounds: ID and SMILES) |
-| `results/` | `Predicted_Class_0_slim.csv` (59,329 compounds predicted Active) and `COCONUT_ML_predictions_slim.csv` (all 378,871 predictions) |
+| `results/` | `Predicted_Class_0_3D.sdf` (59,329 compounds predicted Active) |
 
 ## Method summary
 - Labels: FlexX score <= -25 kJ/mol = Active (class 0), otherwise Inactive (class 1).
