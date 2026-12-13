@@ -24,5 +24,6 @@ Suruchi Bhambri and Prakash C. Jha. *J. Chem. Inf. Model.*
 Prakash C. Jha, Central University of Gujarat, [prakash.jha@cug.ac.in].
 
 ## Zenodo
+| Folder | Contents |
 |---|---|
 | `results/` | `external_data.sdf`, `ML_screened_compounds.sdf`, `Predicted_Class_0.sdf`, `Predicted_Class_1.sdf`|
